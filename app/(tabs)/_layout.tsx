@@ -40,6 +40,28 @@ export default function TabLayout() {
           tabBarIcon: ({ color }) => <IconSymbol size={28} name="paperplane.fill" color={color} />,
         }}
       />
+
+      {/* ===== ここから下を追加しました ===== */}
+
+      <Tabs.Screen
+        name="computer" // computer.js に対応
+        options={{
+          // href: null を設定すると、タブバーにこの項目が表示されなくなります
+          href: null,
+        }}
+      />
+      <Tabs.Screen
+        name="mypage" // mypage.js に対応
+        options={{
+          href: null,
+        }}
+      />
+      <Tabs.Screen
+        name="shop" // shop.js に対応
+        options={{
+          href: null,
+        }}
+      />
     </Tabs>
   );
 }

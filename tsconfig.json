@@ -13,5 +13,5 @@
     "**/*.tsx",
     ".expo/types/**/*.ts",
     "expo-env.d.ts"
-  ]
+, "app/問題表示ホーム画面.jsx", "../NewChessApp/app/ChessboardComponent.tsx", "app/(dojo)/problem.js"  ]
 }
